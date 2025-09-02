@@ -1,0 +1,82 @@
+[
+  { "nivel": "1", "question": "a) I have a dog. It is ___ dog.", "answer": "my" },
+  { "nivel": "1", "question": "b) This is John. That's ___ car.", "answer": "his" },
+  { "nivel": "1", "question": "c) Is this ___ pen, Sarah?", "answer": "your" },
+  { "nivel": "1", "question": "d) They are students. This is ___ classroom.", "answer": "their" },
+  { "nivel": "1", "question": "e) Who does this pen belong to? It belongs to me. It's ___.", "answer": "mine" },
+  { "nivel": "1", "question": "f) Is that phone yours or mine? It's not mine, it's ___.", "answer": "yours" },
+  { "nivel": "1", "question": "g) Whose backpack is that? It belongs to them. It's ___.", "answer": "theirs" },
+  { "nivel": "1", "question": "h) Are these keys hers? No, they're ___.", "answer": "yours" },
+
+  {
+    "nivel": "2",
+    "question": "a) I have ___ umbrella. It's not ____ (you), it's ___",
+    "options": ["an / yours / mine", "a / your / me", "an / your / my", "a / yours / mine"],
+    "answer": "an / yours / mine"
+  },
+  {
+    "nivel": "2",
+    "question": "b) She has ___ idea for the project. That idea is not ___ (we), it's ___",
+    "options": ["a / our / hers", "an / ours / hers", "an / our / her", "a / ours / her"],
+    "answer": "an / ours / hers"
+  },
+  {
+    "nivel": "2",
+    "question": "c) We met ___ artist at the gallery. The painting is not ___ it's ___",
+    "options": ["a / her / our", "a / his / our", "an / his / ours", "an / her / ours"],
+    "answer": "an / his / ours"
+  },
+  {
+    "nivel": "2",
+    "question": "d) He found ___ wallet on the floor. Is it ___ (you)? No, it's not ___ it's ___ (they)",
+    "options": ["a / yours / mine / theirs", "the / your / my / their", "a / yours / my / theirs", "the / yours / mine / theirs"],
+    "answer": "a / yours / my / theirs"
+  },
+  {
+    "nivel": "2",
+    "question": "e) They showed us ___ car yesterday. The car is not ___, it's ___",
+    "options": ["a / ours / theirs", "the / ours / theirs", "a / our / theirs", "the / our / their"],
+    "answer": "the / ours / theirs"
+  },
+
+  {
+    "nivel": "3",
+    "match": [
+      { "left": "A. Talk", "rightOptions": ["b) fat", "c) short", "d) full hair", "e) has red hair", "a) light skin"], "answer": "a) light skin" },
+      { "left": "B. Slim", "rightOptions": ["b) fat", "c) short", "d) full hair", "e) has red hair", "a) light skin"], "answer": "b) fat" },
+      { "left": "C. Bald", "rightOptions": ["b) fat", "c) short", "d) full hair", "e) has red hair", "a) light skin"], "answer": "d) full hair" },
+      { "left": "D. dark skin", "rightOptions": ["b) fat", "c) short", "d) full hair", "e) has red hair", "a) light skin"], "answer": "a) light skin" },
+      { "left": "E. Blonde", "rightOptions": ["b) fat", "c) short", "d) full hair", "e) has red hair", "a) light skin"], "answer": "e) has red hair" }
+    ]
+  },
+
+  {
+    "nivel": "4",
+    "questions": [
+      {
+        "question": "Choose the adverb of the corresponding place",
+        "imgSrc": "img/front.png",
+        "options": ["Front line", "Front", "Up", "Down"],
+        "answer": "Front"
+      },
+      {
+        "question": "Choose the adverb of the corresponding place",
+        "imgSrc": "img/behind.png",
+        "options": ["Behind", "After", "In back of", "Following"],
+        "answer": "Behind"
+      },
+      {
+        "question": "Choose the adverb of the corresponding place",
+        "imgSrc": "img/inside.png",
+        "options": ["Down", "Inside", "Up", "Clean"],
+        "answer": "Inside"
+      },
+      {
+        "question": "Choose the adverb of the corresponding place",
+        "imgSrc": "img/above.png",
+        "options": ["Over", "On top of", "Inside", "Above"],
+        "answer": "Above"
+      }
+    ]
+  }
+]
